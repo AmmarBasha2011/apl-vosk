@@ -1,20 +1,20 @@
 {
-  "name": "vosk",
-  "package": "vosk",
-  "version": "1.0.0",
-  "title": "مكتبة vosk — مكتبة vosk للغة APL للغة APL",
-  "description": "مكتبة vosk للغة APL. كلمات عربية للغة APL تلف حزمة vosk.",
-  "entry": "vosk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vosk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vosk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vosk"
+ "name": "vosk",
+ "package": "vosk",
+ "version": "1.0.0",
+ "title": "مكتبة vosk للغة APL",
+ "description": "مكتبة vosk للغة APL. كلمات عربية للغة APL تلف حزمة vosk.",
+ "entry": "vosk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vosk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vosk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vosk"
 }
