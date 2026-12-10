@@ -3,7 +3,7 @@
  "package": "vosk",
  "version": "1.0.0",
  "title": "مكتبة vosk للغة APL",
- "description": "مكتبة vosk للغة APL. كلمات عربية للغة APL تلف حزمة vosk.",
+ "description": "تعرّف صوتي على الكلام دون اتصال بأسماء عربية: النماذج والدفعات.",
  "entry": "vosk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
